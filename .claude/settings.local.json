@@ -12,7 +12,10 @@
       "Bash(git init:*)",
       "Bash(gh:*)",
       "Bash(python:*)",
-      "Bash(powershell:*)"
+      "Bash(powershell:*)",
+      "Bash(vercel:*)",
+      "Bash(ipconfig:*)",
+      "Bash(git remote set-url:*)"
     ],
     "deny": [],
     "ask": []
